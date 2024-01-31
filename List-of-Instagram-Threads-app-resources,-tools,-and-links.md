@@ -1,5 +1,6 @@
-**List of Threads resources, tools, and links**
+**List of Instagram Threads app resources, tools, and links**
 
+for Threads app (or http://www.threads.net)
 * See also: [Reddit Threads Wiki](https://www.reddit.com/r/ThreadsApp/wiki/index/)
 
 Any additions? Send me a Pull Request or [create an issue](https://github.com/match-gabeflores/threads-tools-list/issues/new)
